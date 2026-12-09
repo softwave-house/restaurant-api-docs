@@ -152,6 +152,7 @@ h1 { max-width: 760px; margin: 0; font-size: clamp(44px, 7vw, 72px); line-height
 .code-copy { padding: 34px; }
 .code-copy h2 { margin: 0 0 12px; font-size: 28px; }
 .code-block { position: relative; margin: 0; padding: 28px; overflow: auto; background: var(--code); color: #d9e7f7; font: 13px/1.75 "SFMono-Regular", Consolas, monospace; }
+.code-block code { border-radius: 0; background: transparent; color: inherit; padding: 0; }
 .code-keyword { color: #66c7ff; }
 .code-value { color: #72dfbe; }
 .entry { margin: 12px 0; padding: 20px; }

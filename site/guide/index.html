@@ -11,18 +11,18 @@
       if (savedTheme === 'dark' || savedTheme === 'light') document.documentElement.dataset.theme = savedTheme;
     })();
   </script>
-  <link rel="icon" type="image/png" href="/restaurant-api-docs/softwave-favicon.png">
-  <link rel="stylesheet" href="/restaurant-api-docs/assets/softwave.css">
+  <link rel="icon" type="image/png" href="/softwave-favicon.png">
+  <link rel="stylesheet" href="/assets/softwave.css">
 </head>
 <body>
 <header class="site-header">
   <nav class="nav-wrap" aria-label="Main navigation">
-    <a class="brand" href="/restaurant-api-docs/" aria-label="Softwave developer portal home"><img src="/restaurant-api-docs/softwave-header-logo.webp" alt="SOFTWAVE Integrated Solutions"></a>
+    <a class="brand" href="/" aria-label="Softwave developer portal home"><img src="/softwave-header-logo.webp" alt="SOFTWAVE Integrated Solutions"></a>
     <div class="nav-links" data-nav-links>
-      <a class="active" href="/restaurant-api-docs/guide/">Documentation</a>
-      <a class="" href="/restaurant-api-docs/testing/">Testing</a>
-      <a class="" href="/restaurant-api-docs/production/">Production</a>
-      <a class="" href="/restaurant-api-docs/changelog/">Changelog</a>
+      <a class="active" href="/guide/">Documentation</a>
+      <a class="" href="/testing/">Testing</a>
+      <a class="" href="/production/">Production</a>
+      <a class="" href="/changelog/">Changelog</a>
     </div>
     <div class="nav-actions">
       <div class="env-switcher" data-env-switcher data-open="false">
@@ -33,12 +33,12 @@
     </button>
     <div class="env-menu" id="environment-options" data-env-menu role="listbox" aria-label="Choose API environment" hidden>
       <div class="env-menu-heading">Switch environment</div>
-      <button class="env-option" data-env-option data-env-href="/restaurant-api-docs/testing/" data-environment="testing" type="button" role="option" aria-selected="true" tabindex="-1">
+      <button class="env-option" data-env-option data-env-href="/testing/" data-environment="testing" type="button" role="option" aria-selected="true" tabindex="-1">
         <span class="env-option-mark" aria-hidden="true">T</span>
         <span class="env-option-copy"><strong>Testing</strong><small>Test your integration</small></span>
         <span class="env-option-badge">TEST</span>
         <span class="env-option-check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="m3 8 3.2 3.2L13 4.5"></path></svg></span>
-      </button><button class="env-option" data-env-option data-env-href="/restaurant-api-docs/production/" data-environment="production" type="button" role="option" aria-selected="false" tabindex="-1">
+      </button><button class="env-option" data-env-option data-env-href="/production/" data-environment="production" type="button" role="option" aria-selected="false" tabindex="-1">
         <span class="env-option-mark" aria-hidden="true">P</span>
         <span class="env-option-copy"><strong>Production</strong><small>Live API environment</small></span>
         <span class="env-option-badge">LIVE</span>
@@ -67,7 +67,7 @@
     <a href="#errors">Error handling</a>
   </aside>
   <article class="page-content">
-    <div class="breadcrumb"><a href="/restaurant-api-docs/">Documentation</a> / Getting started</div>
+    <div class="breadcrumb"><a href="/">Documentation</a> / Getting started</div>
     <h1 id="overview">Build with the Softwave GraphQL API</h1>
     <p>Use the Testing reference while developing, then validate integrations against the Production schema. Both environment references are generated from their own public-safe introspection snapshots.</p>
     <h2 id="authentication">Authentication</h2>
@@ -103,8 +103,8 @@ Content-Type: application/json</code></pre>
     <h2 id="errors">Error handling</h2>
     <p>Inspect the GraphQL <code>errors</code> array and HTTP status from each response. Do not assume an integration failure is a credential issue before checking both.</p>
     <div class="prev-next">
-      <a href="/restaurant-api-docs/testing/">← Testing reference</a>
-      <a href="/restaurant-api-docs/changelog/">Changelog →</a>
+      <a href="/testing/">← Testing reference</a>
+      <a href="/changelog/">Changelog →</a>
     </div>
   </article>
   <aside class="toc" aria-label="On this page">
@@ -120,9 +120,9 @@ Content-Type: application/json</code></pre>
 </div>
 </main>
 <footer class="site-footer"><div class="footer-inner">
-    <img src="/restaurant-api-docs/softwave-header-logo.webp" alt="SOFTWAVE">
+    <img src="/softwave-header-logo.webp" alt="SOFTWAVE">
     <span>Softwave Restaurant API documentation</span>
   </div></footer>
-<script src="/restaurant-api-docs/assets/softwave.js" defer></script>
+<script src="/assets/softwave.js" defer></script>
 </body>
 </html>
