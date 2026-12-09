@@ -1,0 +1,5 @@
+node_modules/
+.work-*/
+snapshots/*.next.json
+snapshots/*.previous.json
+changelog/*.next.json

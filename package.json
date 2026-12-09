@@ -1,0 +1,30 @@
+{
+  "name": "softwave-restaurant-api-docs",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "generate:testing": "node scripts/publish-environment.mjs testing",
+    "generate:production": "node scripts/publish-environment.mjs production",
+    "build:site": "node scripts/build-site.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "graphql": "16.11.0",
+    "spectaql": "3.0.9"
+  },
+  "overrides": {
+    "@graphql-tools/merge": "9.2.8",
+    "@graphql-tools/utils": "12.1.0",
+    "glob": "14.0.6",
+    "js-yaml": "3.15.2",
+    "minimatch": "3.1.4",
+    "tmp": "0.2.7",
+    "glob@14.0.6": {
+      "minimatch": "10.2.1"
+    }
+  }
+}

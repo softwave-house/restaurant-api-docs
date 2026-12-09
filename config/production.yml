@@ -1,0 +1,14 @@
+spectaql:
+  targetDir: ./site/production
+  oneFile: false
+
+introspection:
+  introspectionFile: ./snapshots/production.next.json
+  fieldExpansionDepth: 1
+  queryNameStrategy: none
+
+info:
+  title: Softwave Restaurant API - Production
+  x-htmlTitle: Softwave Restaurant API - Production
+  x-url: https://api.example.invalid/graphql
+  description: Production environment API reference. This documentation is generated from a public-safe schema.

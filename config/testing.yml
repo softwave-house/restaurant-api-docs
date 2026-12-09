@@ -1,0 +1,14 @@
+spectaql:
+  targetDir: ./site/testing
+  oneFile: false
+
+introspection:
+  introspectionFile: ./snapshots/testing.next.json
+  fieldExpansionDepth: 1
+  queryNameStrategy: none
+
+info:
+  title: Softwave Restaurant API - Testing
+  x-htmlTitle: Softwave Restaurant API - Testing
+  x-url: https://api.example.invalid/graphql
+  description: Testing environment API reference. This documentation is generated from a public-safe schema.

@@ -1,0 +1,60 @@
+name: Deploy Production API docs
+
+on:
+  workflow_dispatch:
+  repository_dispatch:
+    types: [production-deployed]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out default branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Generate Production documentation
+        run: npm run generate:production
+        env:
+          PRODUCTION_GRAPHQL_URL: ${{ secrets.PRODUCTION_GRAPHQL_URL }}
+          PRODUCTION_GRAPHQL_TOKEN: ${{ secrets.PRODUCTION_GRAPHQL_TOKEN }}
+      - name: Build complete site
+        run: npm run build:site
+        env:
+          PAGES_BASE_PATH: ${{ vars.PAGES_BASE_PATH || '/restaurant-api-docs' }}
+      - name: Persist Production schema and generated site
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add snapshots/production.json changelog/production.json site
+          if ! git diff --cached --quiet; then
+            git commit -m "docs: update Production GraphQL reference"
+            git push origin "HEAD:${{ github.event.repository.default_branch }}"
+          fi
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
