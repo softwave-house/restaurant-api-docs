@@ -273,7 +273,7 @@ function entryKey(entry) {
 
 export function updateChangelog(previousSnapshot, nextSnapshot, previousChangelog, now = new Date()) {
   const timestamp = now.toISOString();
-  const generated = collectChanges(previousSnapshot, nextSnapshot);
+  const generated = previousSnapshot ? collectChanges(previousSnapshot, nextSnapshot) : [];
   const existing = new Map((previousChangelog?.entries ?? []).map((entry) => [entryKey(entry), entry]));
   const currentKeys = new Set();
   const additions = generated.map((item) => {

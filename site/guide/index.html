@@ -3,54 +3,126 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Getting Started and Authentication | Softwave Restaurant API</title>
-  <style>
-  :root { color-scheme: light; font-family: system-ui, sans-serif; color: #172033; background: #f5f7fb; }
-  * { box-sizing: border-box; }
-  body { margin: 0; }
-  header { background: #10233f; color: white; padding: 1rem max(1.25rem, calc((100% - 1040px) / 2)); }
-  header a { color: white; margin-right: 1.25rem; text-decoration: none; }
-  main { max-width: 1040px; margin: 3rem auto; padding: 0 1.25rem; }
-  h1 { font-size: clamp(2rem, 5vw, 3.25rem); }
-  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
-  .card, .entry { display: block; padding: 1.25rem; border: 1px solid #dce3ee; border-radius: 12px; background: white; }
-  .card { color: inherit; text-decoration: none; }
-  .card:hover { border-color: #3269b3; }
-  .muted { color: #526178; line-height: 1.6; }
-  .entry { margin: 1rem 0; }
-  .entry h2 { font-size: 1.15rem; margin: .25rem 0; }
-  .badge { display: inline-block; border-radius: 999px; padding: .2rem .55rem; margin-right: .4rem; background: #e6efff; color: #164b96; font-size: .75rem; font-weight: 700; }
-  .badge.breaking { background: #ffe8e8; color: #a51d27; }
-  .badge.updated { background: #fff0cf; color: #79500a; }
-  code { background: #edf1f7; border-radius: 4px; padding: .1rem .3rem; }
-  footer { max-width: 1040px; margin: 4rem auto 2rem; padding: 0 1.25rem; color: #526178; font-size: .9rem; }
-  @media (max-width: 560px) { header a { margin-right: .7rem; } main { margin-top: 2rem; } }
-</style>
+  <meta name="theme-color" content="#081a33">
+  <title>Getting Started | Softwave Restaurant API</title>
+  <script>
+    (() => {
+      const savedTheme = localStorage.getItem('softwave-theme');
+      if (savedTheme === 'dark' || savedTheme === 'light') document.documentElement.dataset.theme = savedTheme;
+    })();
+  </script>
+  <link rel="icon" type="image/png" href="/softwave-favicon.png">
+  <link rel="stylesheet" href="/assets/softwave.css">
 </head>
 <body>
-  <header>
-    <nav aria-label="Main navigation">
-      <a href="/restaurant-api-docs/">Home</a>
-      <a href="/restaurant-api-docs/testing/">Testing API</a>
-      <a href="/restaurant-api-docs/production/">Production API</a>
-      <a href="/restaurant-api-docs/changelog/">Changelog</a>
-      <a href="/restaurant-api-docs/guide/">Guides</a>
-    </nav>
-  </header>
-  <main>
-  <h1>Getting Started</h1>
-  <p class="muted">Use the Testing reference while developing, then verify integrations against Production. Each reference documents the schema available in its own environment.</p>
-  <ol>
-    <li>Choose <a href="/restaurant-api-docs/testing/">Testing API</a> or <a href="/restaurant-api-docs/production/">Production API</a>.</li>
-    <li>Use the reference search and navigation to find an operation, its arguments, and return types.</li>
-    <li>Send a GraphQL POST request to the endpoint supplied for your account and environment.</li>
-  </ol>
-  <h2>Authentication</h2>
-  <p>When access is protected, include the API token in the HTTP Authorization header. Obtain credentials through your approved Softwave channel; never put tokens in browser code, source control, or support requests.</p>
-  <pre><code>Authorization: Bearer &lt;YOUR_TOKEN&gt;
+<header class="site-header">
+  <nav class="nav-wrap" aria-label="Main navigation">
+    <a class="brand" href="/" aria-label="Softwave developer portal home"><img src="/softwave-header-logo.webp" alt="SOFTWAVE Integrated Solutions"></a>
+    <div class="nav-links" data-nav-links>
+      <a class="active" href="/guide/">Documentation</a>
+      <a class="" href="/testing/">Testing</a>
+      <a class="" href="/production/">Production</a>
+      <a class="" href="/changelog/">Changelog</a>
+    </div>
+    <div class="nav-actions">
+      <div class="env-switcher" data-env-switcher data-open="false">
+    <button class="env-trigger" data-env-trigger type="button" aria-label="API environment: Testing" aria-haspopup="listbox" aria-expanded="false" aria-controls="environment-options">
+      <span class="env-control-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"></path></svg></span>
+      <span class="env-trigger-name">Testing</span>
+      <svg class="env-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"></path></svg>
+    </button>
+    <div class="env-menu" id="environment-options" data-env-menu role="listbox" aria-label="Choose API environment" hidden>
+      <div class="env-menu-heading">Switch environment</div>
+      <button class="env-option" data-env-option data-env-href="/testing/" data-environment="testing" type="button" role="option" aria-selected="true" tabindex="-1">
+        <span class="env-option-mark" aria-hidden="true">T</span>
+        <span class="env-option-copy"><strong>Testing</strong><small>Test your integration</small></span>
+        <span class="env-option-badge">TEST</span>
+        <span class="env-option-check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="m3 8 3.2 3.2L13 4.5"></path></svg></span>
+      </button><button class="env-option" data-env-option data-env-href="/production/" data-environment="production" type="button" role="option" aria-selected="false" tabindex="-1">
+        <span class="env-option-mark" aria-hidden="true">P</span>
+        <span class="env-option-copy"><strong>Production</strong><small>Live API environment</small></span>
+        <span class="env-option-badge">LIVE</span>
+        <span class="env-option-check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="m3 8 3.2 3.2L13 4.5"></path></svg></span>
+      </button>
+    </div>
+  </div>
+      <button class="icon-button theme-toggle" data-theme-toggle type="button" aria-label="Switch to dark theme" aria-pressed="false">
+        <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+        <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.6A8.5 8.5 0 0 1 8.4 3.8 8.5 8.5 0 1 0 20.2 15.6Z"></path></svg>
+      </button>
+      <button class="icon-button menu-button" data-menu-toggle type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </div>
+  </nav>
+</header>
+<main class="layout">
+<div class="page-layout">
+  <aside class="sidebar" aria-label="Documentation navigation">
+    <div class="sidebar-title">Getting started</div>
+    <a class="active" href="#overview">Overview</a>
+    <a href="#authentication">Authentication</a>
+    <a href="#first-request">First request</a>
+    <a href="#websocket">WebSocket subscriptions</a>
+    <a href="#headers">Request headers</a>
+    <a href="#variables">Variables</a>
+    <a href="#errors">Error handling</a>
+  </aside>
+  <article class="page-content">
+    <div class="breadcrumb"><a href="/">Documentation</a> / Getting started</div>
+    <h1 id="overview">Build with the Softwave GraphQL API</h1>
+    <p>Use the Testing reference while developing, then validate integrations against the Production schema. Both environment references are generated from their own public-safe introspection snapshots.</p>
+    <h2 id="authentication">Authentication</h2>
+    <p>For endpoints that require authentication, send the environment-specific credential as a Bearer token. Obtain credentials through your approved Softwave channel and keep Production credentials private.</p>
+    <pre><code>Authorization: Bearer &lt;YOUR_TOKEN&gt;
 Content-Type: application/json</code></pre>
-  <p>For example, send a JSON body containing <code>query</code> and, when needed, <code>variables</code>. Use environment-specific credentials and keep Production credentials private.</p>
+    <h2 id="first-request">Send a GraphQL request</h2>
+    <p>Send a <code>POST</code> request with a JSON body containing <code>query</code> and, when needed, <code>variables</code>. Use the endpoint supplied for your account and environment.</p>
+    <pre><code>{
+  "query": "query Example { __typename }"
+}</code></pre>
+    <h2 id="websocket">WebSocket subscriptions</h2>
+    <p>Use the standalone secure WebSocket server at <code>wss://softwaveis.cloud:6001</code> to receive subscription events. The channel name comes from your backend GraphQL subscription; the WebSocket server provides the socket ID needed to authorize that channel.</p>
+    <ol>
+      <li><strong>Request a subscription from your backend.</strong> Run the relevant GraphQL subscription and wait for the response containing the channel name.</li>
+      <li><strong>Connect to the WebSocket server.</strong> Open <code>wss://softwaveis.cloud:6001</code>, wait for the connection handshake, and obtain the socket ID from the WebSocket server's connection message.</li>
+      <li><strong>Authorize the channel.</strong> Call <code>&lt;BACKEND_BASE_URL&gt;/auth/subscription</code> with the channel name and socket ID. Use the HTTP method, headers, and request format required by your backend.</li>
+      <li><strong>Authorize the socket.</strong> Read the auth token from the backend response and send it over the open WebSocket using the server's authorization message format. Wait for the server's authorization or subscription confirmation before relying on events.</li>
+    </ol>
+    <p>An example authorization request body is shown below. Match the exact field names and any required wrapper to your backend's contract.</p>
+    <pre><code>{
+  "channel_name": "&lt;CHANNEL_NAME_FROM_SUBSCRIPTION&gt;",
+  "socket_id": "&lt;SOCKET_ID_FROM_WEBSOCKET&gt;"
+}</code></pre>
+    <p>The WebSocket authorization frame and auth-token response field are protocol-specific; use the formats defined by your backend and WebSocket server. Do not persist or log auth tokens, and never expose backend credentials in browser code.</p>
+    <h2 id="headers">Request headers</h2>
+    <ul>
+      <li><code>Content-Type: application/json</code></li>
+      <li><code>Authorization: Bearer &lt;YOUR_TOKEN&gt;</code> when the environment requires authentication</li>
+    </ul>
+    <h2 id="variables">Variables and input objects</h2>
+    <p>Separate operation variables from the query text and pass input values through the GraphQL <code>variables</code> object. Consult the environment reference for the exact argument and input types.</p>
+    <h2 id="errors">Error handling</h2>
+    <p>Inspect the GraphQL <code>errors</code> array and HTTP status from each response. Do not assume an integration failure is a credential issue before checking both.</p>
+    <div class="prev-next">
+      <a href="/testing/">← Testing reference</a>
+      <a href="/changelog/">Changelog →</a>
+    </div>
+  </article>
+  <aside class="toc" aria-label="On this page">
+    <div class="sidebar-title">On this page</div>
+    <a href="#overview">Overview</a>
+    <a href="#authentication">Authentication</a>
+    <a href="#first-request">First request</a>
+    <a href="#websocket">WebSocket subscriptions</a>
+    <a href="#headers">Request headers</a>
+    <a href="#variables">Variables</a>
+    <a href="#errors">Error handling</a>
+  </aside>
+</div>
 </main>
-  <footer>Softwave Restaurant API documentation. API schema descriptions are published publicly.</footer>
+<footer class="site-footer"><div class="footer-inner">
+    <img src="/softwave-header-logo.webp" alt="SOFTWAVE">
+    <span>Softwave Restaurant API documentation</span>
+  </div></footer>
+<script src="/assets/softwave.js" defer></script>
 </body>
 </html>

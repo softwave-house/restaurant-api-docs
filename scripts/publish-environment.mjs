@@ -2,6 +2,7 @@ import { spawnSync } from 'node:child_process';
 import { access, mkdir, readFile, rename, rm, writeFile } from 'node:fs/promises';
 import { relative, resolve } from 'node:path';
 import { updateChangelog } from './schema-changes.mjs';
+import { replaceApiEndpoint } from './reference-html.mjs';
 import { fetchSchema } from './schema-fetch.mjs';
 
 const ROOT = process.cwd();
@@ -70,11 +71,14 @@ try {
     throw new Error(`SpectaQL failed with exit code ${generated.status ?? 'unknown'}.`);
   }
 
-  const generatedIndex = await readFile(resolve(stagedDocs, 'index.html'), 'utf8');
+  const generatedIndexPath = resolve(stagedDocs, 'index.html');
+  const generatedIndex = await readFile(generatedIndexPath, 'utf8');
   if (generatedIndex.length < 100 || !generatedIndex.includes('</html>')) {
     throw new Error('SpectaQL produced an empty or incomplete index.html; existing documentation was preserved.');
   }
-  await verifySpectaQLAssets(generatedIndex, stagedDocs);
+  const endpointIndex = replaceApiEndpoint(generatedIndex, endpoint);
+  await writeFile(generatedIndexPath, endpointIndex);
+  await verifySpectaQLAssets(endpointIndex, stagedDocs);
 
   const nextSnapshot = await readJsonIfPresent(candidatePath);
   const nextChangelog = updateChangelog(previousSnapshot, nextSnapshot, previousChangelog);
