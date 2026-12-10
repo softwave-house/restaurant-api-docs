@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T06:48:09.815Z",
+  "updatedAt": "2026-12-10T06:52:22.372Z",
   "entries": [
+    {
+      "name": "AIConversation.testField",
+      "category": "type-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field AIConversation.testField.",
+      "firstPublishedAt": "2026-12-10T06:52:22.372Z"
+    },
+    {
+      "name": "testAIMessage",
+      "category": "mutation",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed mutation testAIMessage.",
+      "firstPublishedAt": "2026-12-10T06:52:22.372Z"
+    },
     {
       "name": "AIConversation.testField",
       "category": "type-field",
