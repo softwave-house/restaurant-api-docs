@@ -1,5 +1,24 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T06:34:47.089Z",
-  "entries": []
+  "updatedAt": "2026-12-10T06:48:09.815Z",
+  "entries": [
+    {
+      "name": "AIConversation.testField",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field AIConversation.testField (String).",
+      "firstPublishedAt": "2026-12-10T06:48:09.815Z"
+    },
+    {
+      "name": "testAIMessage",
+      "category": "mutation",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added mutation testAIMessage.",
+      "firstPublishedAt": "2026-12-10T06:48:09.815Z"
+    }
+  ]
 }
