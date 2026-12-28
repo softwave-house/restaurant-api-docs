@@ -1,7 +1,763 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T06:11:46.232Z",
+  "updatedAt": "2026-12-28T07:52:41.643Z",
   "entries": [
+    {
+      "name": "AppliedDiscountBreakdown",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type AppliedDiscountBreakdown.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "applyCouponToCart",
+      "category": "mutation",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added mutation applyCouponToCart.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "applyCouponToOrder",
+      "category": "mutation",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added mutation applyCouponToOrder.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "ApplyManualDiscountInput",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type ApplyManualDiscountInput.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "applyManualDiscountToOrder",
+      "category": "mutation",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added mutation applyManualDiscountToOrder.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "CalculateOrderFeesInput.couponCode",
+      "category": "input-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added input field CalculateOrderFeesInput.couponCode (String).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "CalculateOrderFeesInput.manualDiscount",
+      "category": "input-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added input field CalculateOrderFeesInput.manualDiscount (ManualDiscountInput).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "Campaign.createdAt",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field Campaign.createdAt (DateTime!).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "Campaign.description",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field Campaign.description (String).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "Campaign.endDate",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field Campaign.endDate (Date!).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "Campaign.items",
+      "category": "type-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field Campaign.items.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "Campaign.linkable",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field Campaign.linkable (CampaignLinkable).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "Campaign.linkableId",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field Campaign.linkableId (Int).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "Campaign.linkableType",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field Campaign.linkableType (String).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "Campaign.promotion",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field Campaign.promotion (Promotion).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "Campaign.startDate",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field Campaign.startDate (Date!).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "Campaign.updatedAt",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field Campaign.updatedAt (DateTime).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "CampaignInput.description",
+      "category": "input-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added input field CampaignInput.description (String).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "CampaignInput.endDate",
+      "category": "input-field",
+      "changeType": "added",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Added input field CampaignInput.endDate (Date!).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "CampaignInput.linkableId",
+      "category": "input-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added input field CampaignInput.linkableId (Int).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "CampaignInput.linkableType",
+      "category": "input-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added input field CampaignInput.linkableType (String).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "CampaignInput.startDate",
+      "category": "input-field",
+      "changeType": "added",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Added input field CampaignInput.startDate (Date!).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "campaignItem",
+      "category": "query",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed query campaignItem.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "CampaignItem",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type CampaignItem.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "CampaignItemInput",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type CampaignItemInput.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "CampaignLinkable",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type CampaignLinkable.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "Cart.couponCode",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field Cart.couponCode (String).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "CartBonusLine",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type CartBonusLine.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "CartDiscountPreview",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type CartDiscountPreview.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "coupon",
+      "category": "query",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added query coupon.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "Coupon",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type Coupon.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "CouponInput",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type CouponInput.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "CouponPaginator",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type CouponPaginator.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "CouponRedemption",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type CouponRedemption.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "CouponRedemptionStatusCode",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type CouponRedemptionStatusCode.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "CouponValidationResult",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type CouponValidationResult.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "deleteCampaignItem",
+      "category": "mutation",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed mutation deleteCampaignItem.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "deleteCoupon",
+      "category": "mutation",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added mutation deleteCoupon.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "deletePromotion",
+      "category": "mutation",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added mutation deletePromotion.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "DiscountValueType",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type DiscountValueType.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "listCoupons",
+      "category": "query",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added query listCoupons.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "ListCouponsFilterInput",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type ListCouponsFilterInput.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "ListOrdersFilterInput.paymentStatus",
+      "category": "input-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added input field ListOrdersFilterInput.paymentStatus (PaymentStatusCode).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "listProductVariantsDropdown",
+      "category": "query",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added query listProductVariantsDropdown.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "ListProductVariantsFilterInput",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type ListProductVariantsFilterInput.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "listPromotions",
+      "category": "query",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added query listPromotions.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "listPromotionsDropdown",
+      "category": "query",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added query listPromotionsDropdown.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "ListPromotionsFilterInput",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type ListPromotionsFilterInput.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "ManualDiscountInput",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type ManualDiscountInput.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "Order.couponRedemptions",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field Order.couponRedemptions ([CouponRedemption!]!).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "Order.deliveryDiscount",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field Order.deliveryDiscount (Float!).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "Order.discounts",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field Order.discounts ([OrderDiscount!]!).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "Order.discountTotal",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field Order.discountTotal (Float!).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "Order.subtotalDiscount",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field Order.subtotalDiscount (Float!).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "OrderDiscount",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type OrderDiscount.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "OrderFees.appliedDiscounts",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field OrderFees.appliedDiscounts ([AppliedDiscountBreakdown!]!).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "OrderFees.bonusLines",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field OrderFees.bonusLines ([CartBonusLine!]!).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "OrderFees.deliveryDiscount",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field OrderFees.deliveryDiscount (Float!).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "OrderFees.discountTotal",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field OrderFees.discountTotal (Float!).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "OrderFees.effectiveDeliveryFees",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field OrderFees.effectiveDeliveryFees (Float!).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "OrderFees.subtotalDiscount",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field OrderFees.subtotalDiscount (Float!).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "OrderInput.couponCode",
+      "category": "input-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added input field OrderInput.couponCode (String).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "OrderInput.manualDiscount",
+      "category": "input-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added input field OrderInput.manualDiscount (ManualDiscountInput).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "OrderItem.isPromotionBonus",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field OrderItem.isPromotionBonus (Boolean!).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "OrdersSum.totalDiscountAmount",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field OrdersSum.totalDiscountAmount (Float!).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "previewCartDiscounts",
+      "category": "query",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added query previewCartDiscounts.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "promotion",
+      "category": "query",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added query promotion.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "Promotion",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type Promotion.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "PromotionApplicationMethod",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type PromotionApplicationMethod.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "PromotionCustomerScope",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type PromotionCustomerScope.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "PromotionInput",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type PromotionInput.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "PromotionPaginator",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type PromotionPaginator.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "PromotionType",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type PromotionType.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "removeCouponFromCart",
+      "category": "mutation",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added mutation removeCouponFromCart.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "removeOrderDiscount",
+      "category": "mutation",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added mutation removeOrderDiscount.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "RemoveOrderDiscountInput",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type RemoveOrderDiscountInput.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "saveCampaignItem",
+      "category": "mutation",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed mutation saveCampaignItem.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "saveCoupon",
+      "category": "mutation",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added mutation saveCoupon.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "savePromotion",
+      "category": "mutation",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added mutation savePromotion.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "Settings.discountGLAccount",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field Settings.discountGLAccount (GLAccount).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "SettingsInput.discountGLAccountId",
+      "category": "input-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added input field SettingsInput.discountGLAccountId (Int).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "validateCoupon",
+      "category": "query",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added query validateCoupon.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "ValidateCouponInput",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type ValidateCouponInput.",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
+    {
+      "name": "Variant.product",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field Variant.product (Product!).",
+      "firstPublishedAt": "2026-12-28T07:52:41.643Z"
+    },
     {
       "name": "createAIConversation",
       "category": "mutation",
@@ -28,24 +784,6 @@
       "badge": "BREAKING",
       "description": "Removed mutation testAIMessage.",
       "firstPublishedAt": "2026-12-10T06:52:22.372Z"
-    },
-    {
-      "name": "AIConversation.testField",
-      "category": "type-field",
-      "changeType": "added",
-      "severity": "info",
-      "badge": "NEW",
-      "description": "Added field AIConversation.testField (String).",
-      "firstPublishedAt": "2026-12-10T06:48:09.815Z"
-    },
-    {
-      "name": "testAIMessage",
-      "category": "mutation",
-      "changeType": "added",
-      "severity": "info",
-      "badge": "NEW",
-      "description": "Added mutation testAIMessage.",
-      "firstPublishedAt": "2026-12-10T06:48:09.815Z"
     }
   ]
 }
