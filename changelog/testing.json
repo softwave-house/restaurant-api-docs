@@ -1,7 +1,691 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T07:52:41.643Z",
+  "updatedAt": "2026-12-30T08:40:48.465Z",
   "entries": [
+    {
+      "name": "AppliedDiscountBreakdown",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type AppliedDiscountBreakdown.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "applyCouponToCart",
+      "category": "mutation",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed mutation applyCouponToCart.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "applyCouponToOrder",
+      "category": "mutation",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed mutation applyCouponToOrder.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "ApplyManualDiscountInput",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type ApplyManualDiscountInput.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "applyManualDiscountToOrder",
+      "category": "mutation",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed mutation applyManualDiscountToOrder.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "CalculateOrderFeesInput.couponCode",
+      "category": "input-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field CalculateOrderFeesInput.couponCode.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "CalculateOrderFeesInput.manualDiscount",
+      "category": "input-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field CalculateOrderFeesInput.manualDiscount.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "Campaign.createdAt",
+      "category": "type-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field Campaign.createdAt.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "Campaign.endDate",
+      "category": "type-field",
+      "changeType": "updated",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Updated field Campaign.endDate: type changed from Date! to DateTime.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "Campaign.linkable",
+      "category": "type-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field Campaign.linkable.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "Campaign.linkableId",
+      "category": "type-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field Campaign.linkableId.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "Campaign.linkableType",
+      "category": "type-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field Campaign.linkableType.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "Campaign.promotion",
+      "category": "type-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field Campaign.promotion.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "Campaign.startDate",
+      "category": "type-field",
+      "changeType": "updated",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Updated field Campaign.startDate: type changed from Date! to DateTime.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "Campaign.updatedAt",
+      "category": "type-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field Campaign.updatedAt.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "CampaignInput.endDate",
+      "category": "input-field",
+      "changeType": "updated",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Updated field CampaignInput.endDate: type changed from Date! to DateTime.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "CampaignInput.linkableId",
+      "category": "input-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field CampaignInput.linkableId.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "CampaignInput.linkableType",
+      "category": "input-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field CampaignInput.linkableType.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "CampaignInput.startDate",
+      "category": "input-field",
+      "changeType": "updated",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Updated field CampaignInput.startDate: type changed from Date! to DateTime.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "CampaignLinkable",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type CampaignLinkable.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "Cart.couponCode",
+      "category": "type-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field Cart.couponCode.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "CartBonusLine",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type CartBonusLine.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "CartDiscountPreview",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type CartDiscountPreview.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "coupon",
+      "category": "query",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed query coupon.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "Coupon",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type Coupon.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "CouponInput",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type CouponInput.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "CouponPaginator",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type CouponPaginator.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "CouponRedemption",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type CouponRedemption.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "CouponRedemptionStatusCode",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type CouponRedemptionStatusCode.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "CouponValidationResult",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type CouponValidationResult.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "deleteCoupon",
+      "category": "mutation",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed mutation deleteCoupon.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "deletePromotion",
+      "category": "mutation",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed mutation deletePromotion.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "DiscountValueType",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type DiscountValueType.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "listCoupons",
+      "category": "query",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed query listCoupons.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "ListCouponsFilterInput",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type ListCouponsFilterInput.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "ListOrdersFilterInput.paymentStatus",
+      "category": "input-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field ListOrdersFilterInput.paymentStatus.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "listProductVariantsDropdown",
+      "category": "query",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed query listProductVariantsDropdown.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "ListProductVariantsFilterInput",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type ListProductVariantsFilterInput.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "listPromotions",
+      "category": "query",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed query listPromotions.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "listPromotionsDropdown",
+      "category": "query",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed query listPromotionsDropdown.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "ListPromotionsFilterInput",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type ListPromotionsFilterInput.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "ManualDiscountInput",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type ManualDiscountInput.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "Order.couponRedemptions",
+      "category": "type-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field Order.couponRedemptions.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "Order.deliveryDiscount",
+      "category": "type-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field Order.deliveryDiscount.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "Order.discounts",
+      "category": "type-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field Order.discounts.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "Order.discountTotal",
+      "category": "type-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field Order.discountTotal.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "Order.subtotalDiscount",
+      "category": "type-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field Order.subtotalDiscount.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "OrderDiscount",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type OrderDiscount.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "OrderFees.appliedDiscounts",
+      "category": "type-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field OrderFees.appliedDiscounts.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "OrderFees.bonusLines",
+      "category": "type-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field OrderFees.bonusLines.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "OrderFees.deliveryDiscount",
+      "category": "type-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field OrderFees.deliveryDiscount.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "OrderFees.discountTotal",
+      "category": "type-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field OrderFees.discountTotal.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "OrderFees.effectiveDeliveryFees",
+      "category": "type-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field OrderFees.effectiveDeliveryFees.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "OrderFees.subtotalDiscount",
+      "category": "type-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field OrderFees.subtotalDiscount.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "OrderInput.couponCode",
+      "category": "input-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field OrderInput.couponCode.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "OrderInput.manualDiscount",
+      "category": "input-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field OrderInput.manualDiscount.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "OrderItem.isPromotionBonus",
+      "category": "type-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field OrderItem.isPromotionBonus.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "OrdersSum.totalDiscountAmount",
+      "category": "type-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field OrdersSum.totalDiscountAmount.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "previewCartDiscounts",
+      "category": "query",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed query previewCartDiscounts.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "promotion",
+      "category": "query",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed query promotion.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "Promotion",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type Promotion.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "PromotionApplicationMethod",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type PromotionApplicationMethod.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "PromotionCustomerScope",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type PromotionCustomerScope.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "PromotionInput",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type PromotionInput.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "PromotionPaginator",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type PromotionPaginator.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "PromotionType",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type PromotionType.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "removeCouponFromCart",
+      "category": "mutation",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed mutation removeCouponFromCart.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "removeOrderDiscount",
+      "category": "mutation",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed mutation removeOrderDiscount.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "RemoveOrderDiscountInput",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type RemoveOrderDiscountInput.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "saveCoupon",
+      "category": "mutation",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed mutation saveCoupon.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "savePromotion",
+      "category": "mutation",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed mutation savePromotion.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "Settings.discountGLAccount",
+      "category": "type-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field Settings.discountGLAccount.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "SettingsInput.discountGLAccountId",
+      "category": "input-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field SettingsInput.discountGLAccountId.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "validateCoupon",
+      "category": "query",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed query validateCoupon.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "ValidateCouponInput",
+      "category": "type",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed type ValidateCouponInput.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
+    {
+      "name": "Variant.product",
+      "category": "type-field",
+      "changeType": "removed",
+      "severity": "breaking",
+      "badge": "BREAKING",
+      "description": "Removed field Variant.product.",
+      "firstPublishedAt": "2026-12-30T08:40:48.465Z"
+    },
     {
       "name": "AppliedDiscountBreakdown",
       "category": "type",
