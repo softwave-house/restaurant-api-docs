@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T08:58:29.499Z",
+  "updatedAt": "2026-12-30T09:44:56.124Z",
   "entries": [
+    {
+      "name": "CalculateOrderFeesInput.orderId",
+      "category": "input-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added input field CalculateOrderFeesInput.orderId (Int).",
+      "firstPublishedAt": "2026-12-30T09:44:56.124Z"
+    },
+    {
+      "name": "DiscountType",
+      "category": "type",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added type DiscountType.",
+      "firstPublishedAt": "2026-12-30T09:44:56.124Z"
+    },
+    {
+      "name": "generateCouponCode",
+      "category": "mutation",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added mutation generateCouponCode.",
+      "firstPublishedAt": "2026-12-30T09:44:56.124Z"
+    },
+    {
+      "name": "Order.couponCode",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field Order.couponCode (String).",
+      "firstPublishedAt": "2026-12-30T09:44:56.124Z"
+    },
+    {
+      "name": "Order.discount",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field Order.discount (Float!).",
+      "firstPublishedAt": "2026-12-30T09:44:56.124Z"
+    },
+    {
+      "name": "OrderFees.discount",
+      "category": "type-field",
+      "changeType": "added",
+      "severity": "info",
+      "badge": "NEW",
+      "description": "Added field OrderFees.discount (Float!).",
+      "firstPublishedAt": "2026-12-30T09:44:56.124Z"
+    },
     {
       "name": "AppliedDiscountBreakdown",
       "category": "type",
